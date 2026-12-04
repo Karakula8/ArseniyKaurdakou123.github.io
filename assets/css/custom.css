@@ -1,0 +1,86 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.7;
+  letter-spacing: 0.2px;
+}
+
+h1 {
+  font-family: 'Raleway', sans-serif;
+  font-size: 42px;
+  font-weight: 800;
+  color: #20bfa9;
+}
+
+h2 {
+  font-family: 'Raleway', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #20bfa9;
+}
+
+h3 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+h4 {
+  font-size: 21px;
+  font-weight: 600;
+  color: #20bfa9;
+}
+
+h5 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+h6 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #20bfa9;
+}
+
+p {
+  font-size: 16px;
+  color: #dddddd;
+  line-height: 1.8;
+}
+
+.btn,
+button {
+  background-color: #20bfa9;
+  color: #101820;
+  border: 2px solid #20bfa9;
+  border-radius: 25px;
+  padding: 10px 24px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn:hover,
+button:hover {
+  background-color: transparent;
+  color: #20bfa9;
+  border-color: #20bfa9;
+}
+
+.btn:active,
+button:active {
+  transform: scale(0.96);
+}
+
+
+a:not(.nav-link):not(.logo) {
+  color: #20bfa9;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+
+a:not(.nav-link):not(.logo):hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
