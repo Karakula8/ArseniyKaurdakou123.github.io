@@ -230,23 +230,38 @@ a:not(.nav-link):not(.logo):hover {
   background-color: #40545f;
 }
 
+
 .footer .social-links a {
-  background-color: #20bfa9;
-  color: #ffffff;
-  width: 50px;
-  height: 50px;
+  background: #172b3a !important;
+  color: #ffffff !important;
+  border: 2px solid #ffffff !important;
+  width: 58px;
+  height: 58px;
   border-radius: 50%;
-  margin: 0 8px;
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
+  margin: 0 8px;
+  font-size: 23px;
   transition: all 0.3s ease;
 }
 
 
+.footer .social-links a i,
+.footer .social-links a svg {
+  color: #ffffff !important;
+  fill: #ffffff;
+}
+
+
 .footer .social-links a:hover {
-  background-color: #ffffff;
-  color: #20bfa9;
-  transform: translateY(-5px);
-  box-shadow: 0 5px 15px rgba(32, 191, 169, 0.35);
+  background: #20bfa9 !important;
+  border-color: #20bfa9 !important;
+  transform: translateY(-4px);
+}
+
+.footer .social-links a:hover i,
+.footer .social-links a:hover svg {
+  color: #101820 !important;
+  fill: #101820;
 }
