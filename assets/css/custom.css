@@ -275,3 +275,44 @@ a:not(.nav-link):not(.logo):hover {
   color: #101820 !important;
   fill: #101820;
 }
+/* FIX SKILLS PROGRESS BARS */
+
+.skills .progress {
+  height: 60px !important;
+  background: none !important;
+  margin-bottom: 20px;
+}
+
+.skills .progress-bar-wrap {
+  height: 14px !important;
+  background-color: #34434f !important;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.skills .progress-bar {
+  display: block !important;
+  height: 14px !important;
+  background-color: #20bfa9 !important;
+  border-radius: 20px;
+}
+
+.skills .progress-bar[aria-valuenow="85"] {
+  width: 85% !important;
+}
+
+.skills .progress-bar[aria-valuenow="80"] {
+  width: 80% !important;
+}
+
+.skills .progress-bar[aria-valuenow="75"] {
+  width: 75% !important;
+}
+
+.skills .progress-bar[aria-valuenow="90"] {
+  width: 90% !important;
+}
+
+.skills .progress-bar[aria-valuenow="55"] {
+  width: 55% !important;
+}
