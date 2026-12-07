@@ -60,12 +60,14 @@ button {
   transition: all 0.3s ease;
 }
 
+
 .btn:hover,
 button:hover {
   background-color: transparent;
   color: #20bfa9;
   border-color: #20bfa9;
 }
+
 
 .btn:active,
 button:active {
@@ -83,4 +85,147 @@ a:not(.nav-link):not(.logo) {
 a:not(.nav-link):not(.logo):hover {
   color: #ffffff;
   text-decoration: underline;
+}
+
+.about .content {
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 15px;
+  background-color: #202b35;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+.resume .resume-item {
+  padding: 25px;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  background-color: #202b35;
+  border-left: 4px solid #20bfa9;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.portfolio .portfolio-item {
+  padding: 15px;
+  margin-bottom: 25px;
+}
+
+.portfolio .portfolio-content {
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #20bfa9;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.3);
+}
+
+.header {
+  background-color: #101820;
+  border-bottom: 2px solid #20bfa9;
+  padding: 15px 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.navmenu a {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  padding: 10px 14px;
+}
+
+.navmenu a.active {
+  color: #20bfa9;
+}
+
+.skills .progress {
+  height: 16px;
+  background-color: #34434f;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  overflow: hidden;
+}
+
+.skills .progress-bar {
+  background-color: #20bfa9;
+  border-radius: 12px;
+}
+
+.services ul {
+  list-style: none;
+  padding-left: 10px;
+}
+
+.services ul li {
+  position: relative;
+  padding: 8px 10px 8px 28px;
+}
+
+.services ul li::before {
+  content: "✓";
+  color: #20bfa9;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+
+.services ol {
+  list-style: none;
+  counter-reset: service-step;
+  padding-left: 10px;
+}
+
+.services ol li {
+  counter-increment: service-step;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+.services ol li::before {
+  content: counter(service-step) ". ";
+  color: #20bfa9;
+  font-weight: bold;
+}
+
+
+.services ul ul {
+  margin-top: 8px;
+  margin-left: 20px;
+  border-left: 2px solid #20bfa9;
+  padding-left: 15px;
+}
+
+.services ul ul li::before {
+  content: "–";
+  color: #ffffff;
+}
+
+.services table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  margin-top: 25px;
+}
+
+.services table th {
+  background-color: #20bfa9;
+  color: #101820;
+  padding: 15px;
+  border: 1px solid #20bfa9;
+}
+
+.services table td {
+  padding: 15px;
+  border: 1px solid #53616b;
+}
+
+
+.services table tbody tr:nth-child(even) {
+  background-color: #263640;
+}
+
+.services table tbody tr:nth-child(odd) {
+  background-color: #18232c;
+}
+
+
+.services table tbody tr:hover {
+  background-color: #40545f;
 }
