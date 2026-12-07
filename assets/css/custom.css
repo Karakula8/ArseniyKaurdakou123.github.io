@@ -225,9 +225,10 @@ a:not(.nav-link):not(.logo):hover {
   background-color: #18232c;
 }
 
-
-.services table tbody tr:hover {
-  background-color: #40545f;
+.services table tbody tr:hover td {
+  background-color: #40545f !important;
+  color: #ffffff !important;
+  transition: background-color 0.3s ease;
 }
 
 
@@ -252,6 +253,7 @@ a:not(.nav-link):not(.logo):hover {
   color: #ffffff !important;
   fill: #ffffff;
 }
+
 
 
 .footer .social-links a:hover {
