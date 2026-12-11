@@ -702,3 +702,26 @@ a:not(.nav-link):not(.logo):hover {
 .form-result p {
   margin-bottom: 8px;
 }
+
+
+.skill-select {
+  display: block;
+  width: 100%;
+  margin-top: 15px;
+  padding: 8px 10px;
+  background-color: #101820;
+  color: #ffffff;
+  border: 1px solid #20bfa9;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.skill-select:focus {
+  outline: none;
+  border-color: #ffffff;
+  box-shadow: 0 0 5px rgba(32, 191, 169, 0.6);
+}
+
+.xp-fill {
+  transition: width 0.5s ease;
+}
