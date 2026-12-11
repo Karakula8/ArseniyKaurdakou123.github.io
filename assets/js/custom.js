@@ -231,6 +231,17 @@ document.addEventListener("DOMContentLoaded", function () {
     { name: "MATLAB", status: "Completed", xp: 70 },
     { name: "GitHub", status: "Completed", xp: 65 }
   ];
+const savedStatuses = localStorage.getItem("skillStatuses");
+
+if (savedStatuses) {
+  const statuses = JSON.parse(savedStatuses);
+
+  skills.forEach(function (skill, index) {
+    if (statuses[index]) {
+      skill.status = statuses[index];
+    }
+  });
+}
 
   function renderSkills() {
 
@@ -344,10 +355,16 @@ document.addEventListener("DOMContentLoaded", function () {
 
       const index = Number(event.target.dataset.index);
 
-      skills[index].status = event.target.value;
+     skills[index].status = event.target.value;
 
-      renderSkills();
-      updateProgress();
+const statuses = skills.map(function (skill) {
+  return skill.status;
+});
+
+localStorage.setItem("skillStatuses", JSON.stringify(statuses));
+
+renderSkills();
+updateProgress();
 
     }
 
