@@ -141,35 +141,91 @@
 
         </div>
 
-        <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="600">
-          <div class="row gy-4">
+        <form id="contactForm" class="contact-form" novalidate>
 
-            <div class="col-md-6">
-              <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
-            </div>
+  <div class="row gy-4">
 
-            <div class="col-md-6 ">
-              <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
-            </div>
+    <!-- First name -->
+    <div class="col-md-6">
+      <label for="firstName">First name</label>
+      <input type="text" id="firstName" name="firstName"
+        class="form-control" placeholder="Your first name" required>
+      <small class="error-message"></small>
+    </div>
 
-            <div class="col-md-12">
-              <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
-            </div>
+    <!-- Last name -->
+    <div class="col-md-6">
+      <label for="lastName">Last name</label>
+      <input type="text" id="lastName" name="lastName"
+        class="form-control" placeholder="Your last name" required>
+      <small class="error-message"></small>
+    </div>
 
-            <div class="col-md-12">
-              <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
-            </div>
+    <!-- Email -->
+    <div class="col-md-6">
+      <label for="email">Email address</label>
+      <input type="email" id="email" name="email"
+        class="form-control" placeholder="Your email" required>
+      <small class="error-message"></small>
+    </div>
 
-            <div class="col-md-12 text-center">
-              <div class="loading">Loading</div>
-              <div class="error-message"></div>
-              <div class="sent-message">Your message has been sent. Thank you!</div>
+    <!-- Phone -->
+    <div class="col-md-6">
+      <label for="phone">Phone number</label>
+      <input type="tel" id="phone" name="phone"
+        class="form-control" placeholder="+370 6XX XXXXX"
+        required>
+      <small class="error-message"></small>
+    </div>
 
-              <button type="submit">Send Message</button>
-            </div>
+    <!-- Address -->
+    <div class="col-md-12">
+      <label for="address">Address</label>
+      <input type="text" id="address" name="address"
+        class="form-control" placeholder="Your address" required>
+      <small class="error-message"></small>
+    </div>
 
-          </div>
-        </form><!-- End Contact Form -->
+    <!-- Rating 1 -->
+    <div class="col-md-12">
+      <label for="rating1">How would you rate the website design?</label>
+      <input type="range" id="rating1" name="rating1"
+        class="form-range" min="1" max="10" value="5">
+      <output id="rating1Value">5</output> / 10
+    </div>
+
+    <!-- Rating 2 -->
+    <div class="col-md-12">
+      <label for="rating2">How would you rate website usability?</label>
+      <input type="range" id="rating2" name="rating2"
+        class="form-range" min="1" max="10" value="5">
+      <output id="rating2Value">5</output> / 10
+    </div>
+
+    <!-- Rating 3 -->
+    <div class="col-md-12">
+      <label for="rating3">How would you rate your overall experience?</label>
+      <input type="range" id="rating3" name="rating3"
+        class="form-range" min="1" max="10" value="5">
+      <output id="rating3Value">5</output> / 10
+    </div>
+
+    <!-- Buttons -->
+    <div class="col-md-12 text-center">
+      <button type="submit" id="submitButton" disabled>
+        Submit
+      </button>
+
+      <button type="button" id="clearButton">
+        Clear
+      </button>
+    </div>
+
+  </div>
+</form>
+
+<!-- Submitted information -->
+<div id="formResult" class="form-result"></div>
 
       </div>
 
@@ -223,6 +279,8 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+
+<script src="assets/js/custom.js"></script>
 
 </body>
 
