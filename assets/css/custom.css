@@ -496,3 +496,38 @@ a:not(.nav-link):not(.logo):hover {
   }
 
 }
+
+.animated-gradient {
+  padding: 40px;
+  margin: 30px 0;
+  border-radius: 15px;
+  text-align: center;
+  background: linear-gradient(
+    120deg,
+    #102a43,
+    #087e8b,
+    #20bfa9,
+    #102a43
+  );
+  background-size: 300% 300%;
+  animation: gradient-move 8s ease infinite;
+}
+
+.animated-gradient h3,
+.animated-gradient p {
+  color: #ffffff;
+}
+
+@keyframes gradient-move {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
