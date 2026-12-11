@@ -2,6 +2,7 @@
 document.addEventListener("DOMContentLoaded", function () {
 
   const form = document.getElementById("contactForm");
+  if (!form) return;
   const submitButton = document.getElementById("submitButton");
   const clearButton = document.getElementById("clearButton");
   const result = document.getElementById("formResult");
@@ -216,5 +217,143 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
   submitButton.disabled = true;
+
+});
+
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const skills = [
+    { name: "HTML", status: "Planned", xp: 40 },
+    { name: "CSS", status: "Planned", xp: 50 },
+    { name: "JavaScript", status: "In Progress", xp: 60 },
+    { name: "Responsive Design", status: "In Progress", xp: 55 },
+    { name: "MATLAB", status: "Completed", xp: 70 },
+    { name: "GitHub", status: "Completed", xp: 65 }
+  ];
+
+  function renderSkills() {
+
+    const planned = document.getElementById("plannedSkills");
+    const inProgress = document.getElementById("inProgressSkills");
+    const completed = document.getElementById("completedSkillsList");
+
+    planned.innerHTML = "";
+    inProgress.innerHTML = "";
+    completed.innerHTML = "";
+
+    skills.forEach(function (skill, index) {
+
+      const card = document.createElement("div");
+      card.className = "skill-card";
+
+      card.innerHTML = `
+        <h5>${skill.name}</h5>
+
+        <span class="skill-status">${skill.status}</span>
+        <span class="skill-xp">${skill.xp} XP</span>
+
+        <select class="skill-select" data-index="${index}">
+          <option value="Planned" ${skill.status === "Planned" ? "selected" : ""}>Planned</option>
+          <option value="In Progress" ${skill.status === "In Progress" ? "selected" : ""}>In Progress</option>
+          <option value="Completed" ${skill.status === "Completed" ? "selected" : ""}>Completed</option>
+        </select>
+      `;
+
+      if (skill.status === "Planned") {
+        planned.appendChild(card);
+      } else if (skill.status === "In Progress") {
+        inProgress.appendChild(card);
+      } else {
+        completed.appendChild(card);
+      }
+
+    });
+
+  }
+
+  function updateProgress() {
+
+    const completedSkills = skills.filter(function (skill) {
+      return skill.status === "Completed";
+    });
+
+    const totalXP = completedSkills.reduce(function (sum, skill) {
+      return sum + skill.xp;
+    }, 0);
+
+    const totalSkills = skills.length;
+    const completedCount = completedSkills.length;
+    const completionRate = Math.round(
+      (completedCount / totalSkills) * 100
+    );
+
+    let level;
+    let rank;
+    let currentThreshold;
+    let nextThreshold;
+
+    if (totalXP >= 300) {
+      level = 4;
+      rank = "Professional";
+      currentThreshold = 300;
+      nextThreshold = 300;
+    } else if (totalXP >= 150) {
+      level = 3;
+      rank = "Specialist";
+      currentThreshold = 150;
+      nextThreshold = 300;
+    } else if (totalXP >= 50) {
+      level = 2;
+      rank = "Trainee";
+      currentThreshold = 50;
+      nextThreshold = 150;
+    } else {
+      level = 1;
+      rank = "Beginner";
+      currentThreshold = 0;
+      nextThreshold = 50;
+    }
+
+    const progress = level === 4
+      ? 100
+      : ((totalXP - currentThreshold) /
+         (nextThreshold - currentThreshold)) * 100;
+
+    document.getElementById("totalXP").textContent = totalXP + " XP";
+    document.getElementById("currentLevel").textContent = "Level " + level;
+    document.getElementById("currentRank").textContent = rank;
+
+    document.getElementById("totalSkills").textContent = totalSkills;
+    document.getElementById("completedSkills").textContent = completedCount;
+    document.getElementById("completionRate").textContent = completionRate + "%";
+
+    document.getElementById("progressTitle").textContent =
+      level === 4 ? "Maximum Level Reached" : "Progress to Level " + (level + 1);
+
+    document.getElementById("xpText").textContent =
+      level === 4 ? totalXP + " XP" : totalXP + " / " + nextThreshold + " XP";
+
+    document.getElementById("xpFill").style.width = progress + "%";
+
+  }
+
+  document.addEventListener("change", function (event) {
+
+    if (event.target.classList.contains("skill-select")) {
+
+      const index = Number(event.target.dataset.index);
+
+      skills[index].status = event.target.value;
+
+      renderSkills();
+      updateProgress();
+
+    }
+
+  });
+
+  renderSkills();
+  updateProgress();
 
 });
