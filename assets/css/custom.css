@@ -531,3 +531,54 @@ a:not(.nav-link):not(.logo):hover {
     background-position: 0% 50%;
   }
 }
+
+
+.about-shapes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  padding: 40px;
+  overflow: hidden;
+}
+
+
+.shape.circle {
+  width: 65px;
+  height: 65px;
+  background: #20bfa9;
+  border-radius: 50%;
+  animation: rotate-circle 4s linear infinite;
+}
+
+
+.shape.triangle {
+  width: 0;
+  height: 0;
+  border-left: 35px solid transparent;
+  border-right: 35px solid transparent;
+  border-bottom: 65px solid #398ee8;
+  animation: float-triangle 3s ease-in-out infinite;
+}
+
+
+@keyframes rotate-circle {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+@keyframes float-triangle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+}
