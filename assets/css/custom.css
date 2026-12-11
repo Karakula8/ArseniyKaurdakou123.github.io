@@ -543,15 +543,6 @@ a:not(.nav-link):not(.logo):hover {
 }
 
 
-.shape.circle {
-  width: 65px;
-  height: 65px;
-  background: #20bfa9;
-  border-radius: 50%;
-  animation: rotate-circle 4s linear infinite;
-}
-
-
 .shape.triangle {
   width: 0;
   height: 0;
@@ -559,17 +550,6 @@ a:not(.nav-link):not(.logo):hover {
   border-right: 35px solid transparent;
   border-bottom: 65px solid #398ee8;
   animation: float-triangle 3s ease-in-out infinite;
-}
-
-
-@keyframes rotate-circle {
-  from {
-    transform: rotate(0deg);
-  }
-
-  to {
-    transform: rotate(360deg);
-  }
 }
 
 
