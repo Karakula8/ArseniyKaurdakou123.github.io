@@ -90,47 +90,47 @@ data-typed-items="AI Systems Student"></span><span class="typed-cursor typed-cur
       </div>
 
     </section><!-- /Hero Section -->
+
 <!-- Progress Section -->
 <section id="progress" class="progress-module section">
 
   <div class="container">
 
-    <!-- Module heading -->
     <div class="section-title">
       <h2>My Progress</h2>
       <p>Track my skills and learning achievements</p>
     </div>
 
-    <!-- User information -->
+    <!-- XP Summary -->
     <div class="progress-summary">
 
       <div class="summary-card">
         <h4>Total XP</h4>
-        <p>340 XP</p>
+        <p id="totalXP">0 XP</p>
       </div>
 
       <div class="summary-card">
         <h4>Level</h4>
-        <p>Level 4</p>
+        <p id="currentLevel">Level 1</p>
       </div>
 
       <div class="summary-card">
         <h4>Rank</h4>
-        <p>Professional</p>
+        <p id="currentRank">Beginner</p>
       </div>
 
     </div>
 
-    <!-- XP progress bar -->
+    <!-- XP Progress Bar -->
     <div class="xp-section">
 
       <div class="xp-heading">
-        <h4>Progress to Level 4</h4>
-        <span>340 / 300 XP</span>
+        <h4 id="progressTitle">Progress to Level 2</h4>
+        <span id="xpText">0 / 50 XP</span>
       </div>
 
       <div class="xp-bar">
-        <div class="xp-fill"></div>
+        <div class="xp-fill" id="xpFill"></div>
       </div>
 
     </div>
@@ -140,17 +140,17 @@ data-typed-items="AI Systems Student"></span><span class="typed-cursor typed-cur
 
       <div class="stat-card">
         <h4>Total Skills</h4>
-        <p>6</p>
+        <p id="totalSkills">6</p>
       </div>
 
       <div class="stat-card">
         <h4>Completed Skills</h4>
-        <p>2</p>
+        <p id="completedSkills">0</p>
       </div>
 
       <div class="stat-card">
         <h4>Completion Rate</h4>
-        <p>33%</p>
+        <p id="completionRate">0%</p>
       </div>
 
     </div>
@@ -160,55 +160,19 @@ data-typed-items="AI Systems Student"></span><span class="typed-cursor typed-cur
 
     <div class="kanban-board">
 
-      <!-- Planned -->
       <div class="kanban-column planned">
         <h4>Planned</h4>
-
-        <div class="skill-card">
-          <h5>HTML</h5>
-          <span class="skill-status">Planned</span>
-          <span class="skill-xp">40 XP</span>
-        </div>
-
-        <div class="skill-card">
-          <h5>CSS</h5>
-          <span class="skill-status">Planned</span>
-          <span class="skill-xp">50 XP</span>
-        </div>
+        <div id="plannedSkills"></div>
       </div>
 
-      <!-- In Progress -->
       <div class="kanban-column in-progress">
         <h4>In Progress</h4>
-
-        <div class="skill-card">
-          <h5>JavaScript</h5>
-          <span class="skill-status">In Progress</span>
-          <span class="skill-xp">60 XP</span>
-        </div>
-
-        <div class="skill-card">
-          <h5>Responsive Design</h5>
-          <span class="skill-status">In Progress</span>
-          <span class="skill-xp">55 XP</span>
-        </div>
+        <div id="inProgressSkills"></div>
       </div>
 
-      <!-- Completed -->
       <div class="kanban-column completed">
         <h4>Completed</h4>
-
-        <div class="skill-card">
-          <h5>MATLAB</h5>
-          <span class="skill-status">Completed</span>
-          <span class="skill-xp">70 XP</span>
-        </div>
-
-        <div class="skill-card">
-          <h5>GitHub</h5>
-          <span class="skill-status">Completed</span>
-          <span class="skill-xp">65 XP</span>
-        </div>
+        <div id="completedSkillsList"></div>
       </div>
 
     </div>
@@ -217,6 +181,7 @@ data-typed-items="AI Systems Student"></span><span class="typed-cursor typed-cur
 
 </section>
 <!-- /Progress Section -->
+
   </main>
 
   <footer id="footer" class="footer dark-background">
@@ -265,6 +230,7 @@ data-typed-items="AI Systems Student"></span><span class="typed-cursor typed-cur
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/custom.js"></script>
 
 </body>
 
